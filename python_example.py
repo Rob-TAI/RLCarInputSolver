@@ -1,3 +1,9 @@
+import sys
+import os
+
+# Add the module to Python path
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'python', 'out', 'Release'))
+
 import rlcis_py
 from rlcis_py import Vec, RotMat, CarControls, SolverCarState, SolverConfig, SolveResult
 

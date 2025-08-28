@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(C:\\Users\\rob\\Documents\\repos\\RLCarInputSolver/**)",
+      "Read(C:\\Users\\rob\\Documents\\repos\\RLCarInputSolver/**)",
+      "Bash(python:*)",
+      "Bash(uv pip install:*)",
+      "Bash(uv run:*)",
+      "Read(C:\\Users\\rob\\Documents\\repos\\RLCarInputSolver/**)",
+      "Read(C:\\Users\\rob\\Documents\\repos\\RLCarInputSolver/**)",
+      "Read(C:\\Users\\rob\\Documents\\repos\\RLCarInputSolver/**)",
+      "Bash(uv sync:*)",
+      "Read(C:\\Users\\rob\\Documents\\repos\\RLCarInputSolver\\python\\out\\Release/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

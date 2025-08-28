@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake:*)",
+      "Bash(choco:*)",
+      "Bash(scoop install:*)",
+      "Bash(set PYTHONPATH=python/out/Release)",
+      "Bash(python:*)",
+      "Bash(copy python\\out\\Release\\rlcis_py.cp313-win_amd64.pyd rlcis_py.pyd)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

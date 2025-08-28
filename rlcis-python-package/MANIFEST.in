@@ -1,0 +1,21 @@
+# Include the README and license
+include README.md
+include LICENSE
+
+# Include type information
+include rlcis_py/py.typed
+recursive-include rlcis_py *.pyi
+
+# Include compiled extensions
+recursive-include rlcis_py *.pyd *.so *.dll
+
+# Include examples and tests
+recursive-include examples *.py
+recursive-include tests *.py
+
+# Exclude development files
+exclude .gitignore
+exclude pyproject.toml.bak
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+recursive-exclude * *~
